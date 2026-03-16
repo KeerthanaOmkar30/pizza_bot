@@ -1,0 +1,39 @@
+{
+  "id": "4efd616c-4572-4c75-8cd0-97b716bc79b7",
+  "parentId": "26cb960c-86e9-4f0a-8405-c8024a2ac728",
+  "rootParentId": "26cb960c-86e9-4f0a-8405-c8024a2ac728",
+  "name": "Bunny - yes",
+  "auto": true,
+  "contexts": [
+    "Bunny-followup"
+  ],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "Bunny.Bunny-yes",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "en",
+          "speech": [
+            "thaks you for pizza with coke"
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "value": "veg",
+    "synonyms": [
+      "veg"
+    ]
+  },
+  {
+    "value": "non veg",
+    "synonyms": [
+      "non veg"
+    ]
+  },
+  {
+    "value": "onion",
+    "synonyms": [
+      "onion"
+    ]
+  },
+  {
+    "value": "extra cheese",
+    "synonyms": [
+      "extra cheese"
+    ]
+  }
+]

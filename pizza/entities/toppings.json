@@ -1,0 +1,9 @@
+{
+  "id": "2e3da724-b1f4-4ace-8086-56bcf2147de1",
+  "name": "toppings",
+  "isOverridable": true,
+  "isEnum": false,
+  "isRegexp": false,
+  "automatedExpansion": false,
+  "allowFuzzyExtraction": false
+}

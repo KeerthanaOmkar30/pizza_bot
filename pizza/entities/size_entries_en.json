@@ -1,0 +1,20 @@
+[
+  {
+    "value": "regular",
+    "synonyms": [
+      "regular"
+    ]
+  },
+  {
+    "value": "small",
+    "synonyms": [
+      "small"
+    ]
+  },
+  {
+    "value": "large",
+    "synonyms": [
+      "large"
+    ]
+  }
+]

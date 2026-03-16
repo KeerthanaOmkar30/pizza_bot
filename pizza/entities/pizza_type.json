@@ -1,0 +1,9 @@
+{
+  "id": "fd12900d-a288-40c6-8543-4758e9720200",
+  "name": "pizza_type",
+  "isOverridable": true,
+  "isEnum": false,
+  "isRegexp": false,
+  "automatedExpansion": false,
+  "allowFuzzyExtraction": false
+}

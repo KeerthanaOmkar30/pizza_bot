@@ -1,0 +1,9 @@
+{
+  "id": "4191eede-25ff-432c-b06b-90504a7eeb4d",
+  "name": "size",
+  "isOverridable": true,
+  "isEnum": false,
+  "isRegexp": false,
+  "automatedExpansion": false,
+  "allowFuzzyExtraction": false
+}

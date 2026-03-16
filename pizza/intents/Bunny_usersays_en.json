@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5e3d8da8-cb45-4913-acd3-4b72f9fedd5b",
+    "data": [
+      {
+        "text": "order pizza ",
+        "userDefined": false
+      },
+      {
+        "text": "here",
+        "meta": "@sys.address",
+        "alias": "address",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "872274e5-24e9-4196-94d9-43f7d32e6305",
+    "data": [
+      {
+        "text": "order me pizza ",
+        "userDefined": false
+      },
+      {
+        "text": "now",
+        "meta": "@sys.date-time",
+        "alias": "date-time",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "b984e066-79f7-47e3-9009-e32ab3f7cc9c",
+    "data": [
+      {
+        "text": "enter pizza ",
+        "userDefined": false
+      },
+      {
+        "text": "quantity",
+        "meta": "@sys.number",
+        "alias": "number",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "6c7730c5-7bf8-40db-a28a-6f9c998dcade",
+    "data": [
+      {
+        "text": "choose ur ",
+        "userDefined": false
+      },
+      {
+        "text": "topping",
+        "meta": "@toppings",
+        "alias": "toppings",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "f6013179-a947-4057-81f5-2edb1a6c5ef2",
+    "data": [
+      {
+        "text": "enter ",
+        "userDefined": false
+      },
+      {
+        "text": "pizza type",
+        "meta": "@pizza_type",
+        "alias": "pizza_type",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "12bc3919-98b5-48d2-832a-189807af4868",
+    "data": [
+      {
+        "text": "could u order me small ",
+        "userDefined": false
+      },
+      {
+        "text": "size",
+        "meta": "@size",
+        "alias": "size",
+        "userDefined": true
+      },
+      {
+        "text": " pizza",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "746de3ce-6158-4374-9e16-f68d228255fc",
+    "data": [
+      {
+        "text": "order me pizza",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 1,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "64fa4e78-9e7a-442b-b56c-9c55944490df",
+    "data": [
+      {
+        "text": "order me pizza through ",
+        "userDefined": false
+      },
+      {
+        "text": "email id",
+        "meta": "@sys.email",
+        "alias": "email",
+        "userDefined": true
+      },
+      {
+        "text": " and ",
+        "userDefined": false
+      },
+      {
+        "text": "phone number",
+        "meta": "@sys.phone-number",
+        "alias": "phone-number",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  }
+]

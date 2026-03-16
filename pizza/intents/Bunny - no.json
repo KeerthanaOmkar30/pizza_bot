@@ -1,0 +1,39 @@
+{
+  "id": "60380ade-69bb-49e1-a245-1ad95e0945ec",
+  "parentId": "26cb960c-86e9-4f0a-8405-c8024a2ac728",
+  "rootParentId": "26cb960c-86e9-4f0a-8405-c8024a2ac728",
+  "name": "Bunny - no",
+  "auto": true,
+  "contexts": [
+    "Bunny-followup"
+  ],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "Bunny.Bunny-no",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "en",
+          "speech": [
+            "thank your for ordering pizza"
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}
